@@ -20,5 +20,6 @@ bundle ins --path ./vendor/bundle -j 10
 
 ### start up 
 ```
-bundle exec rails c puma
+bundle exec rails s puma
+open http://localhost:3000
 ```
