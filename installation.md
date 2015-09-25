@@ -1,13 +1,24 @@
 # Installation
 
-- install rbenv
+### install rbenv
 `brew install rbenv ruby-build`
 
-- install ruby
+### install ruby
 `rbenv install 2.2.3`
 
-- install bundler
+### install bundler
 `gem install bundler --no-ri --no-rdoc`
 
-- checkout
-`git clone `
+### checkout
+`git clone git@github.com:iine/iiname.git`
+
+### bundle ins
+```
+cd iiname
+bundle ins --path ./vendor/bundle -j 10
+```
+
+### start up 
+```
+bundle exec rails c puma
+```
