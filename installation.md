@@ -6,16 +6,24 @@ http://brew.sh/index_ja.html
 ```
 
 ### install rbenv
-`brew install rbenv ruby-build`
+```
+brew(or apt-get) install rbenv ruby-build
+```
 
 ### install ruby
-`rbenv install 2.2.3`
+```
+rbenv install 2.2.3
+```
 
 ### install bundler
-`gem install bundler --no-ri --no-rdoc`
+```
+gem install bundler --no-ri --no-rdoc
+```
 
 ### checkout
-`git clone git@github.com:iine/iiname.git`
+```
+git clone git@github.com:iine/iiname.git
+```
 
 ### bundle ins
 ```
