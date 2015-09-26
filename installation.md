@@ -15,14 +15,14 @@ brew(or apt-get) install rbenv ruby-build
 rbenv install 2.2.3
 ```
 
-### install bundler
-```
-gem install bundler --no-ri --no-rdoc
-```
-
 ### checkout
 ```
 git clone git@github.com:iine/iiname.git
+```
+
+### install bundler
+```
+gem install bundler --no-ri --no-rdoc
 ```
 
 ### bundle ins
