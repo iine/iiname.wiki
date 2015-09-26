@@ -7,7 +7,7 @@ http://brew.sh/index_ja.html
 
 ### install rbenv
 ```
-brew(or apt-get) install rbenv ruby-build
+brew(or apt-get) install rbenv ruby-build qmake
 ```
 
 ### install ruby
