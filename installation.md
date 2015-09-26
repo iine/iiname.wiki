@@ -23,6 +23,7 @@ git clone git@github.com:iine/iiname.git
 ### install bundler
 ```
 gem install bundler --no-ri --no-rdoc
+rbenv rehash
 ```
 
 ### bundle ins
