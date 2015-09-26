@@ -7,7 +7,7 @@ http://brew.sh/index_ja.html
 
 ### install rbenv
 ```
-brew(or apt-get) install rbenv ruby-build qt4(qmake)
+brew(or apt-get) install rbenv ruby-build qt4(qmake) postgresql(postgresql-devel)
 ```
 
 ### install ruby
