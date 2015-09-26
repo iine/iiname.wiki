@@ -1,5 +1,10 @@
 # Installation
 
+### homebrew
+```
+http://brew.sh/index_ja.html
+```
+
 ### install rbenv
 `brew install rbenv ruby-build`
 
