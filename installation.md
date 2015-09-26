@@ -18,6 +18,7 @@ rbenv install 2.2.3
 ### checkout
 ```
 git clone git@github.com:iine/iiname.git
+cd iiname
 ```
 
 ### install bundler
@@ -28,7 +29,6 @@ rbenv rehash
 
 ### bundle ins
 ```
-cd iiname
 bundle ins --path ./vendor/bundle -j 10
 ```
 
