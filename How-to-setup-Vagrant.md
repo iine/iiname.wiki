@@ -33,8 +33,8 @@
 ## 参考文献
 
 * 前提知識的な記事
- VirtualBox上のUbuntuでNAT+ホストオンリーネットワーク構成にするメモ
- 
+
+ VirtualBox上のUbuntuでNAT+ホストオンリーネットワーク構成にするメモ　　
  http://qiita.com/hnw/items/77be84138f5ec48353da
 
  これは前提知識として知っておくべきこと。実際にはvagrantが自動でやってくれるので必要ない 
