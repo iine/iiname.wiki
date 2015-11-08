@@ -4,9 +4,11 @@
 
  1. ポートホワーディングの設定
 
+    Vagrant.configure(2) do |config|
     config.vm.network :forwarded_port, guest: 22, host: 2222, id: "ssh", auto_correct: true
     config.vm.network "forwarded_port", guest: 3000, host: 3000
     config.vm.network "forwarded_port", guest: 4567, host: 4567
+    end
 
  2. ホストオンリーアダプターの追加 (nfsマウントはこのアダプター経由で通信する)
 
