@@ -1,6 +1,6 @@
 Vagrantの設定
 
-Vagrantファイルの変更
+* Vagrantファイルの変更
 1. ポートホワーディングの設定
   config.vm.network :forwarded_port, guest: 22, host: 2222, id: "ssh", auto_correct: true
   config.vm.network "forwarded_port", guest: 3000, host: 3000
@@ -13,7 +13,7 @@ Vagrantファイルの変更
   config.vm.synced_folder ".", "/vagrant", :nfs => true
   config.vm.boot_timeout = 600
 
-4. Windows7 Home Editionの場合は別途、nfsサーバのソフトが必要
+* Windows7 Home Editionの場合は別途、nfsサーバのソフトが必要
 
 ----
 参考文献
