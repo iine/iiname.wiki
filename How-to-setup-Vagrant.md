@@ -2,22 +2,29 @@
 
 ## Vagrantファイルの変更
 
+ 下記の設定をVagrantfileに追加する。
+ 似たような行がコメントなっていたりするので、探して変更する。ないときは追加。
+
  1. ポートホワーディングの設定
 
-    Vagrant.configure(2) do |config|
+    ```
     config.vm.network :forwarded_port, guest: 22, host: 2222, id: "ssh", auto_correct: true
     config.vm.network "forwarded_port", guest: 3000, host: 3000
     config.vm.network "forwarded_port", guest: 4567, host: 4567
-    end
+    ```
 
  2. ホストオンリーアダプターの追加 (nfsマウントはこのアダプター経由で通信する)
-
+    
+    ```
     config.vm.network "private_network", ip: "192.168.33.10"
+    ```
 
  3. 同期フォルダーの設定
 
+    ```
     config.vm.synced_folder ".", "/vagrant", :nfs => true
     config.vm.boot_timeout = 600
+    ```
 
 ## ホストマシンでNFSの設定
  Windows7 Home Editionの場合は別途、nfsサーバのソフトが必要
