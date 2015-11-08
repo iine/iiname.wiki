@@ -6,12 +6,14 @@
 
     config.vm.network :forwarded_port, guest: 22, host: 2222, id: "ssh", auto_correct: true
     config.vm.network "forwarded_port", guest: 3000, host: 3000
-    config.vm.network "forwarded_port", guest: 4567, host: 4567`
+    config.vm.network "forwarded_port", guest: 4567, host: 4567
 
  2. ホストオンリーアダプターの追加 (nfsマウントはこのアダプター経由で通信する)
+
     config.vm.network "private_network", ip: "192.168.33.10"
 
  3. 同期フォルダーの設定
+
     config.vm.synced_folder ".", "/vagrant", :nfs => true
     config.vm.boot_timeout = 600
 
