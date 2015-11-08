@@ -3,6 +3,7 @@
 * Vagrantファイルの変更
 
  1. ポートホワーディングの設定
+
     config.vm.network :forwarded_port, guest: 22, host: 2222, id: "ssh", auto_correct: true
     config.vm.network "forwarded_port", guest: 3000, host: 3000
     config.vm.network "forwarded_port", guest: 4567, host: 4567
@@ -36,6 +37,7 @@
 
 * パスワード聞いてこなくするためのsudoersファイルの設定
  VagrantでNFSを使うときのsudoパスワード入力を省略する方法
+
  http://issei-m.hatenablog.jp/entry/2013/11/06/131242
 
 * メモ：Vagrant の NFS synced folder でいちいちパスワード聞いてこなくするやつ
